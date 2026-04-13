@@ -1,0 +1,12 @@
+# Robots.txt for Independent-Researcher-Sovereign-Archive
+# Author: Kallol Chakrabarti (Helix Originator)
+
+User-agent: *
+Allow: /
+
+# Direct crawlers to the Sitemap for faster indexing of evidence
+Sitemap: https://helixoriginator.github.io/Independent-Researcher-Sovereign-Archive/sitemap.xml
+
+# Ensure search engines index your primary verification assets
+Allow: /*.png
+Allow: /index.html
